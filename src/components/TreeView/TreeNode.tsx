@@ -8,7 +8,7 @@ import {
   addChild,
 } from "../../redux/tree/treeSlice";
 import { fetchChildren } from "../../data/mockTreeData";
-import "./tree.css";
+import "./Tree.css";
 
 interface Props {
   node: TreeNode;
