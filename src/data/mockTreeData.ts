@@ -16,13 +16,13 @@ export const fetchChildren = (parentId: string): Promise<TreeNode[]> => {
         {
           id: `${parentId}-1`,
           name: "Child Node 1",
-          children: [],        // ✅ REQUIRED
+          children: [],        
           isExpanded: false,
         },
         {
           id: `${parentId}-2`,
           name: "Child Node 2",
-          children: [],        // ✅ REQUIRED
+          children: [],        
           isExpanded: false,
         },
       ]);
