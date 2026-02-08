@@ -2,7 +2,7 @@ import { DragDropContext, Droppable, type DropResult } from "@hello-pangea/dnd";
 import { useAppDispatch, useAppSelector } from "../../hooks";
 import TreeNodeItem from "./TreeNode";
 import { setTree } from "../../redux/tree/treeSlice";
-import "./tree.css";
+import "./Tree.css";
 
 export default function TreeView() {
   const tree = useAppSelector((s) => s.tree.tree);
